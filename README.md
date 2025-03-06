@@ -53,7 +53,7 @@ Source : www.sorkintype.com
 
 Montserrat Font, Copyright 2011 The Montserrat Project Authors
 License : the SIL Open Font License, Version 1.1
-Source : https://github.com/JulietaUla/Montserrat
+Source : git@github.com:smartMinion221/Wordpress-pizza.git
 
 Roboto Font, Copyright Christian Robertson
 License :  Apache License, Version 2.0
